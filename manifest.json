@@ -1,0 +1,13 @@
+{
+  "background_color": "#121212",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Pixel Studio Ultra AI",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Pixel Studio",
+  "start_url": "/",
+  "theme_color": "rgb(124, 58, 237)",
+  "id": "pixel-studio-ultra-ai",
+  "description": "A powerful and easy-to-use photo editing app."
+}
