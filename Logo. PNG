@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080617">
+<meta name="description" content="Pixel Studio Ultra AI — Create, Edit, Explore.">
+<title>Pixel Studio Ultra AI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff;font-family:Arial,sans-serif;background:radial-gradient(circle at 50% 0%,#20105a 0,#080617 55%,#03030b 100%)}
+header{padding:18px 16px;text-align:center}.logo-wrap{max-width:1050px;margin:auto}
+.site-logo{display:block;width:100%;max-width:1050px;height:auto;margin:auto;object-fit:contain;filter:drop-shadow(0 0 18px #5f32ff59)}
+.hero{text-align:center;padding:24px 18px 34px}h1{font-size:clamp(30px,7vw,54px);margin:8px 0 12px}h1 span{color:#ffd84d}
+.tagline{color:#d8d4f4;font-size:17px;line-height:1.5}.start{display:inline-block;margin-top:18px;padding:14px 30px;border:1px solid #d7aaff;border-radius:30px;color:white;text-decoration:none;font-weight:bold;background:linear-gradient(100deg,#a000ff,#315dff);box-shadow:0 0 22px #783dff70}
+.section{max-width:1050px;margin:auto;padding:10px 18px 38px}.section h2{text-align:center;margin:10px 0 22px}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tool{padding:20px 14px;text-align:center;border-radius:16px;border:1px solid #5140a0;background:linear-gradient(145deg,#17143a,#0c0b20)}
+.tool .icon{font-size:32px}.tool strong{display:block;margin-top:8px}
+footer{padding:22px 12px;text-align:center;color:#c7c2df;border-top:1px solid #292044}footer b{color:#ffd84d}
+@media(max-width:600px){header{padding:12px 10px}.tools{grid-template-columns:repeat(2,1fr)}.hero{padding-top:12px}}
+</style>
+</head>
+<body>
+<header><div class="logo-wrap">
+<!-- GitHub par logo image ko isi folder mein logo.png naam se upload karein -->
+<img class="site-logo" src="logo.png" alt="Pixel Studio Ultra AI logo">
+</div></header>
+<main>
+<section class="hero">
+<h1>Pixel Studio <span>Ultra AI</span></h1>
+<p class="tagline">Create • Edit • Explore<br>Your creative world, all in one place.</p>
+<a class="start" href="#tools">START NOW →</a>
+</section>
+<section class="section" id="tools">
+<h2>Explore Our Tools</h2>
+<div class="tools">
+<div class="tool"><div class="icon">🖼️</div><strong>Photo Editor</strong></div>
+<div class="tool"><div class="icon">🎤</div><strong>Singing AI</strong></div>
+<div class="tool"><div class="icon">✨</div><strong>Image Generator</strong></div>
+<div class="tool"><div class="icon">🎬</div><strong>Video Generator</strong></div>
+<div class="tool"><div class="icon">💬</div><strong>AI Chat</strong></div>
+<div class="tool"><div class="icon">✂️</div><strong>Background Remover</strong></div>
+</div></section></main>
+<footer>© 2026 Pixel Studio Ultra AI<br><b>Produced by The Bittu Rockstar</b></footer>
+</body></html>
